@@ -6,4 +6,4 @@
 
 1- Aysara Yashuzakova - 22050141034
 
-2-
+2- Abdullah Tülek - 22050111079
