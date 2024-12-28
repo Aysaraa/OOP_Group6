@@ -26,7 +26,7 @@ int main(int argc, char *argv[])
         qDebug() << "ERROR: to connect to the database. ";
         return -1; // If the database connection failed the app will close.
     }
-    //qDebug() << "Working directory:" << QDir::currentPath();
+    qDebug() << "Working directory:" << QDir::currentPath();
 
     // Check the database connection
     DatabaseManager::instance().checkDatabaseConnection();
