@@ -4,6 +4,11 @@
 
 https://youtu.be/pLYXbYHpBDo
 
+***Doxygen Report***
+
+https://github.com/Aysaraa/OOP_Group6/tree/main/LibraryManagement5/html
+
+https://github.com/Aysaraa/OOP_Group6/blob/main/LibraryManagement5/html/class_librarian.html
 
 ***Group NO: 6***
 
